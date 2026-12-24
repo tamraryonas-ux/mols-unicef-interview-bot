@@ -1,6 +1,7 @@
 name: Run Telegram Bot Every 5 Hours
 
 on:
+  push
   schedule:
     - cron: "0 */5 * * *"
   workflow_dispatch:
